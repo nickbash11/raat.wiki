@@ -35,8 +35,7 @@ start() {
 }
  
 stop() {
-	kill -9 $(cat $PID) 2>/dev/null
-	rm -f $PID
+	kill -QUIT $(cat $PID) 2>/dev/null
 }
 
 restart()
